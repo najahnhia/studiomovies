@@ -1,0 +1,6 @@
+{
+  "name": "Free Animation",
+  "description": "Stream free animation movies and anime with AI suggestions, a cinematic media player, and local watchlist persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
